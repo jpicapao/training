@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="buttons">
+        <button command="show-modal" commandfor="my-dialog">New book</button>
+
+        <dialog id="my-dialog">
+            <form id="form">
+                <div>
+                    <label for="author">Author:</label>
+                    <input type="text" name="author" id="author" required>
+                </div>
+                <div>
+                    <label for="title">Title:</label>
+                    <input type="text" name="title" id="title" required>
+                </div>
+                <div>
+                    <label for="pages">pages:</label>
+                    <input type="number" min="0" name="pages" id="pages" required>
+                </div>
+                <button type="submit">Validate</button>
+            </form>
+            <button commandfor="my-dialog" command="close">Close</button>
+        </dialog>
+        <button command="show-modal" commandfor="my-dialog2">remove book</button>
+
+        <dialog id="my-dialog2">
+            <form id="form2">
+                <div>
+                    <label for="id">ID to remove:</label>
+                    <input type="text" name="id" id="id" required>
+                </div>
+
+                <button type="submit">remove</button>
+            </form>
+            <button commandfor="my-dialog2" command="close">Close</button>
+        </dialog>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Author</th>
+                <th>Title</th>
+                <th>Pages</th>
+            </tr>
+        </thead>
+        <tbody class="myTable">
+
+        </tbody>
+    </table>
+    <script src="main.js"></script>
+</body>
+
+</html>
