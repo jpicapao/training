@@ -1,0 +1,69 @@
+/* src/styles.css */
+body {
+    background-color: wheat;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: rgb(224, 151, 17);
+    height: 50px;
+}
+
+nav {
+    display: flex;
+
+    gap: 18px;
+}
+
+button {
+    background-color: orange;
+    border-radius: 5px;
+    border: 2px solid rgba(255, 255, 255, 0.41);
+    color: white;
+    font-size: 18px;
+}
+
+button:hover {
+    background-color: green;
+}
+
+#content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(18, 111, 18);
+
+}
+
+#content img {
+    border-radius: 5px;
+    border: solid 5px green;
+    box-shadow: 5px 5px orange;
+}
+
+p {
+    font-size: 18px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+
+}
+
+.card {
+    background-color: white;
+    color: green;
+    box-shadow: 5px 5px orange;
+    height: 200px;
+    width: 250px;
+    border-radius: 5px;
+    text-align: center;
+}
