@@ -7,16 +7,20 @@ body {
     justify-content: flex-start;
     flex-direction: column;
     gap: 20px;
-    background-color: cadetblue;
+    background-color: rgb(36, 32, 98);
 }
 
 .gameboard {
+    background-color: rgb(92, 92, 166);
     width: 500px;
     height: 500px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(3, 1fr);
-    gap: 8px
+    gap: 8px;
+    padding: 8px;
+    border-radius: 5px;
+
 }
 
 .head {
@@ -36,5 +40,49 @@ body {
     align-items: center;
     font-size: 70px;
     font-weight: bold;
+    border-radius: 5px;
 
+}
+
+div label {
+    color: white;
+    font-size: 18px;
+}
+
+#startGame {
+    background-color: rgb(11, 181, 11);
+    border-style: none;
+    border-radius: 5px;
+    padding: 10px;
+    color: white;
+
+}
+
+#restart {
+    background-color: rgb(181, 11, 56);
+    border-style: none;
+    border-radius: 5px;
+    padding: 10px;
+    color: white;
+
+}
+
+#buttons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 12px;
+    flex-direction: row;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+#gameMessage {
+    color: white;
+    font-size: 24px;
+}
+
+h1 {
+    color: rgb(202, 201, 221);
+    margin-bottom: 5px;
 }
